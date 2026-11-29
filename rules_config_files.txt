@@ -91,7 +91,7 @@ Provider,Abbreviation
 Microsoft-Windows-Security-Auditing,Sec
 Microsoft-Windows-Sysmon,Sysmon
 Microsoft-Windows-TaskScheduler,TaskScheduler
-Microsoft-Windows-TerminalServices-Gateway/Operational,RDS-GTW
+Microsoft-Windows-TerminalServices-Gateway,RDS-GTW
 Microsoft-Windows-TerminalServices-LocalSessionManager,RDS-LSM
 Microsoft-Windows-TerminalServices-RemoteConnectionManager,RDS-RCM
 Microsoft-Windows-WMI-Activity,WMI-Activity
@@ -1719,15 +1719,15 @@ RewriteFieldData:
         - '%%7171': 'LOCK_SERVICE_DB_FOR_EXCLUSIVE_ACCESS'
         - '%%7172': 'QUERY_SERVICE_DB_LOCK_STATE'
         - '%%7173': 'SET_LAST_KNOWN_GOOD_STATE_OF_SERVICE_DB'
-        - '%%7184': 'SeImpersonatePrivilege'
-        - '%%7185': 'SeCreateGlobalPrivilege'
-        - '%%7186': 'SeTrustedCredManAccessPrivilege'
-        - '%%7187': 'SeRelabelPrivilege'
-        - '%%7188': 'SeIncreaseWorkingSetPrivilege'
-        - '%%7189': 'SeTimeZonePrivilege'
-        - '%%7190': 'SeCreateSymbolicLinkPrivilege'
-        - '%%7191': 'SeDelegateSessionUserImpersonatePrivilege'
-        - '%%7192': 'SeManageVolumePrivilege'
+        - '%%7184': 'QUERY_SERVICE_CONFIG_INFO'
+        - '%%7185': 'SET_SERVICE_CONFIG_INFO'
+        - '%%7186': 'QUERY_STATUS_OF_SERVICE'
+        - '%%7187': 'ENUM_DEPENDENCIES_OF_SERVICE'
+        - '%%7188': 'START_SERVICE'
+        - '%%7189': 'STOP_SERVICE'
+        - '%%7190': 'PAUSE_OR_CONTINUE_SERVICE'
+        - '%%7191': 'QUERY_INFO_FROM_SERVICE'
+        - '%%7192': 'ISSUE_SERVICE_SPECIFIC_CONTROL_COMMANDS'
 HexToDecimal: 'ProcessId'
 
 sample-evtx: |
@@ -2627,7 +2627,7 @@ Microsoft-Windows-Kernel-WHEA/Operational,KernelWHEA
 Microsoft-Windows-TerminalServices-Gateway/Operational,RDS-GTW
 Microsoft-Windows-TerminalServices-RemoteConnectionManager/Operational,RDS-RCM
 Microsoft-Windows-TerminalServices-LocalSessionManager/Operational,RDS-LSM
-PowerShellCore,PwShCore
+PowerShellCore/Operational,PwShCore
 
 ---FILE_END---
 ---FILE_START---
